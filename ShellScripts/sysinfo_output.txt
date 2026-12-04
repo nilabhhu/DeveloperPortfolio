@@ -1,0 +1,21 @@
+============================================================
+System Information Report | Nilabh Roy | Roll No: 2601010139
+Generated on: Fri Dec  4 22:34:48 IST 2026
+============================================================
+
+--- CPU Information ---
+Model name: 12th Gen Intel(R) Core(TM) i5-12450H
+CPU(s): 12
+
+--- Memory Usage ---
+Total: 15.68Gi | Used: 13.15Gi | Free: 2.53Gi
+
+--- Top 3 Processes by CPU Usage ---
+Linux 'ps aux' in Git Bash does not expose %CPU; showing top 3 by CPU(s) via PowerShell:
+Name      Id CPU(s)
+----      -- ------
+Gemini 17112 185.53
+brave   8276 128.03
+brave  18972 103.11
+
+Report generated successfully.
