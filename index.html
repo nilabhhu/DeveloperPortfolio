@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nilabh Roy | Developer Portfolio</title>
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --surface: #131a2a;
+      --surface-hover: #1a2338;
+      --border: #24304a;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.12);
+      --gold: #fbbf24;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top right, #14213d 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 48px 24px 72px;
+    }
+    header {
+      padding: 36px 32px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      margin-bottom: 32px;
+    }
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .pill {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+    }
+    .pill-gold {
+      background: rgba(251, 191, 36, 0.12);
+      color: var(--gold);
+      border-color: rgba(251, 191, 36, 0.28);
+    }
+    h1 {
+      font-size: 2.3rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+      margin-bottom: 6px;
+    }
+    .subtitle {
+      font-size: 1.05rem;
+      color: var(--muted);
+    }
+    section {
+      margin-bottom: 36px;
+    }
+    h2 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 16px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px 24px;
+    }
+    .skills-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .skill-badge {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+    .project-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .project-card:hover {
+      background: var(--surface-hover);
+      border-color: var(--accent);
+    }
+    .project-card.featured {
+      border-color: rgba(56, 189, 248, 0.55);
+    }
+    .project-card h3 {
+      font-size: 1.1rem;
+      color: #ffffff;
+      margin-bottom: 8px;
+    }
+    .project-card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+    .project-link {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .project-link:hover {
+      text-decoration: underline;
+    }
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .contact-btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 10px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 600;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    .contact-btn:hover {
+      border-color: var(--accent);
+      background: var(--surface-hover);
+    }
+    footer {
+      margin-top: 40px;
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge-row">
+        <span class="pill">K.R. Mangalam University</span>
+        <span class="pill">B.Tech CSE 2026</span>
+        <span class="pill pill-gold">AARAMBHATHON 2.0 Winner</span>
+        <span class="pill pill-gold">Tech Fusion 3rd Place</span>
+      </div>
+      <h1>Nilabh Roy</h1>
+      <p class="subtitle">Computer Science &amp; Engineering Student &bull; Builder of Practical Web &amp; Applied AI Tools</p>
+    </header>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="card">
+        <p>
+          I am Nilabh Roy, a B.Tech CSE (2026) student at K.R. Mangalam University (Roll No: 2601010139) focused on
+          systems foundations, shell automation, REST APIs, and full-stack product engineering. I enjoy turning real-world
+          problems into working prototypes—earning 1st place at AARAMBHATHON 2.0 and 3rd place at Tech Fusion—while
+          building a strong foundation in Linux, Git workflows, and clean software architecture.
+        </p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <span class="skill-badge">Python</span>
+        <span class="skill-badge">Bash / Shell Scripting</span>
+        <span class="skill-badge">Git &amp; GitHub</span>
+        <span class="skill-badge">Linux CLI</span>
+        <span class="skill-badge">HTML5</span>
+        <span class="skill-badge">CSS3</span>
+        <span class="skill-badge">JavaScript</span>
+        <span class="skill-badge">REST APIs (curl, jq, Postman)</span>
+        <span class="skill-badge">Figma</span>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card featured">
+          <div>
+            <h3>DeveloperPortfolio</h3>
+            <p>
+              CSE103 capstone repository featuring workstation profiling, binary conversions, Bash automation scripts
+              (<code>sysinfo.sh</code> &amp; <code>backup.sh</code>), REST API inspection with <code>curl</code>/<code>jq</code>,
+              an ATS-friendly resume, and this GitHub Pages portfolio.
+            </p>
+          </div>
+          <a class="project-link" href="https://github.com/nilabhhu/DeveloperPortfolio" target="_blank" rel="noopener">
+            View on GitHub &rarr;
+          </a>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <h3>HealYaar</h3>
+            <p>Digital health-support prototype focused on accessible symptom guidance and patient-first workflows.</p>
+          </div>
+          <span class="project-link">Health &amp; Wellness Prototype</span>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <h3>BolNote</h3>
+            <p>Voice-first note-taking tool designed to capture spoken thoughts and organize structured notes quickly.</p>
+          </div>
+          <span class="project-link">Voice &amp; Productivity</span>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <h3>MixLearn Studio</h3>
+            <p>Interactive learning studio concept blending modular study materials with hands-on practice flows.</p>
+          </div>
+          <span class="project-link">EdTech Platform</span>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <h3>PayFlex</h3>
+            <p>Streamlined payment and expense-splitting interface built for fast everyday peer transactions.</p>
+          </div>
+          <span class="project-link">FinTech Concept</span>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <h3>BusBuddy</h3>
+            <p>Campus and commuter transit companion concept for clearer route visibility and arrival tracking.</p>
+          </div>
+          <span class="project-link">Mobility &amp; Transit</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="contact-links">
+        <a class="contact-btn" href="https://github.com/nilabhhu" target="_blank" rel="noopener">GitHub: @nilabhhu</a>
+        <a class="contact-btn" href="https://www.linkedin.com/in/nilabh-roy-b24802430/" target="_blank" rel="noopener">LinkedIn Profile</a>
+        <a class="contact-btn" href="mailto:nilabhhu@gmail.com">nilabhhu@gmail.com</a>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 Nilabh Roy &bull; K.R. Mangalam University &bull; CSE103 Capstone
+    </footer>
+  </div>
+</body>
+</html>
