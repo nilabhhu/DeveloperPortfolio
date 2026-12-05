@@ -1,3 +1,119 @@
-===
+=== uname -a ===
+MINGW64_NT-10.0-26200 nil 3.6.10-710e5275.x86_64 2026-07-28 09:32 UTC x86_64 Msys
+
+=== ls -la /c/Users/NILABH ===
+total 44025
+-rw-r--r-- 1 NILABH 197121     6579 Aug  1  2025 -1.14-windows.xml
+drwxr-xr-x 1 NILABH 197121        0 Dec  5 11:16 .
+drwxr-xr-x 1 NILABH 197121        0 Oct 20  2024 ..
+drwxr-xr-x 1 NILABH 197121        0 Oct 21 18:47 .Icecream Ebook Reader
+drwxr-xr-x 1 NILABH 197121        0 Sep 28 18:07 .VirtualBox
+drwxr-xr-x 1 NILABH 197121        0 Dec  3 10:16 .agents
+drwxr-xr-x 1 NILABH 197121        0 Dec  1 13:30 .android
+drwxr-xr-x 1 NILABH 197121        0 Oct 27 00:36 .antigravity-ide
+-rw-r--r-- 1 NILABH 197121     7474 Dec  4 23:54 .bash_history
+drwxr-xr-x 1 NILABH 197121        0 Nov 30 15:12 .bun
+drwxr-xr-x 1 NILABH 197121        0 Nov 30 16:10 .cache
+drwxr-xr-x 1 NILABH 197121        0 Dec  4 01:52 .claude
+drwxr-xr-x 1 NILABH 197121        0 Dec  5 21:27 .claude-mem
+-rw-r--r-- 1 NILABH 197121   192764 Dec  4 01:53 .claude.json
+drwxr-xr-x 1 NILABH 197121        0 Dec  5 21:25 .codex
+drwxr-xr-x 1 NILABH 197121        0 Dec  2 21:09 .config
+drwxr-xr-x 1 NILABH 197121        0 Nov  8 16:14 .copilot
+drwxr-xr-x 1 NILABH 197121        0 Dec  3 10:12 .freebuff
+drwxr-xr-x 1 NILABH 197121        0 Dec  2 09:41 .gemini
+-rw-r--r-- 1 NILABH 197121      345 Dec  4 22:28 .gitconfig
+drwxr-xr-x 1 NILABH 197121        0 Dec  4 22:31 .headroom
+drwxr-xr-x 1 NILABH 197121        0 Nov 25 18:53 .hyperframes
+drwxr-xr-x 1 NILABH 197121        0 Nov 30 16:32 .impeccable
+drwxr-xr-x 1 NILABH 197121        0 Mar 15  2025 .insomniac
+-rw-r--r-- 1 NILABH 197121       26 Nov 22 22:57 .lesshst
+-rw-r--r-- 1 NILABH 197121     1154 Oct 29  2024 .lmmsrc.xml
+drwxr-xr-x 1 NILABH 197121        0 Nov 30 15:06 .local
+drwxr-xr-x 1 NILABH 197121        0 Dec  1 11:53 .niche-machine
+-rw-r--r-- 1 NILABH 197121        0 Nov 11 23:57 .node_repl_history
+-rw-r--r-- 1 NILABH 197121       40 Nov 24 17:43 .npmrc
+drwxr-xr-x 1 NILABH 197121        0 Dec  1 11:48 .omniroute
+drwxr-xr-x 1 NILABH 197121        0 Nov 25 14:20 .premiere-mcp-bridge
+-rw-r--r-- 1 NILABH 197121      131 Nov 12 13:15 .python_history
+drwxr-xr-x 1 NILABH 197121        0 Nov 25 18:48 .reelmimic
+drwxr-xr-x 1 NILABH 197121        0 Oct 27 00:50 .streamlit
+drwxr-xr-x 1 NILABH 197121        0 Sep 16 10:37 .vscode
+drwxr-xr-x 1 NILABH 197121        0 Sep 22 14:25 .vscode-dictation
+drwxr-xr-x 1 NILABH 197121        0 Jun 11 20:43 .vscode-shared
+drwxr-xr-x 1 NILABH 197121        0 Nov 30 18:55 .xerj
+drwxr-xr-x 1 NILABH 197121        0 Dec  4 15:31 AppData
+lrwxrwxrwx 1 NILABH 197121       31 Oct 20  2024 Application Data -> /c/Users/NILABH/AppData/Roaming
+drwxr-xr-x 1 NILABH 197121        0 Nov 30 17:11 BolNote-by-Aaloo-Pratha
+drwxr-xr-x 1 NILABH 197121        0 Oct 26 08:28 Calibre Library
+drwxr-xr-x 1 NILABH 197121        0 Oct 20  2024 Contacts
+lrwxrwxrwx 1 NILABH 197121       59 Oct 20  2024 Cookies -> /c/Users/NILABH/AppData/Local/Microsoft/Windows/INetCookies
+drwxr-xr-x 1 NILABH 197121        0 Oct 24 18:22 CrossDevice
+drwxr-xr-x 1 NILABH 197121        0 Dec  3 00:21 Desktop
+drwxr-xr-x 1 NILABH 197121        0 Dec  4 22:36 DeveloperPortfolio
+drwxr-xr-x 1 NILABH 197121        0 Dec  4 22:50 DeveloperPortfolio_Backups
+drwxr-xr-x 1 NILABH 197121        0 Nov 11 01:05 Documents
+drwxr-xr-x 1 NILABH 197121        0 Dec  5 18:59 Downloads
+drwxr-xr-x 1 NILABH 197121        0 Oct 20  2024 Favorites
+drwxr-xr-x 1 NILABH 197121        0 Aug  5 00:58 IdeaProjects
+drwxr-xr-x 1 NILABH 197121        0 Oct 20  2024 Links
+lrwxrwxrwx 1 NILABH 197121       29 Oct 20  2024 Local Settings -> /c/Users/NILABH/AppData/Local
+drwxr-xr-x 1 NILABH 197121        0 Oct  9  2025 Muse Hub
+drwxr-xr-x 1 NILABH 197121        0 Dec  4 13:29 Music
+lrwxrwxrwx 1 NILABH 197121       25 Oct 20  2024 My Documents -> /c/Users/NILABH/Documents
+-rw-r--r-- 1 NILABH 197121 26214400 Dec  4 15:31 NTUSER.DAT
+-rw-r--r-- 1 NILABH 197121  1118208 Dec  5 11:17 NTUSER.DAT{2ad838bb-efea-11ee-a54d-000d3a94eaa1}.TxR.0.regtrans-ms
+-rw-r--r-- 1 NILABH 197121    12288 Dec  5 11:17 NTUSER.DAT{2ad838bb-efea-11ee-a54d-000d3a94eaa1}.TxR.0.regtrans-ms.cnpf
+-rw-r--r-- 1 NILABH 197121  1118208 Dec  5 11:17 NTUSER.DAT{2ad838bb-efea-11ee-a54d-000d3a94eaa1}.TxR.1.regtrans-ms
+-rw-r--r-- 1 NILABH 197121     4096 Dec  5 11:17 NTUSER.DAT{2ad838bb-efea-11ee-a54d-000d3a94eaa1}.TxR.1.regtrans-ms.cnpf
+-rw-r--r-- 1 NILABH 197121  1118208 Dec  5 11:17 NTUSER.DAT{2ad838bb-efea-11ee-a54d-000d3a94eaa1}.TxR.2.regtrans-ms
+-rw-r--r-- 1 NILABH 197121     4096 Dec  5 11:17 NTUSER.DAT{2ad838bb-efea-11ee-a54d-000d3a94eaa1}.TxR.2.regtrans-ms.cnpf
+-rw-r--r-- 1 NILABH 197121    73728 Dec  5 11:17 NTUSER.DAT{2ad838bb-efea-11ee-a54d-000d3a94eaa1}.TxR.blf
+-rw-r--r-- 1 NILABH 197121    45056 Dec  5 11:17 NTUSER.DAT{2ad838bb-efea-11ee-a54d-000d3a94eaa1}.TxR.blf.cnpf
+-rw-r--r-- 1 NILABH 197121    73728 Jul 16 13:34 NTUSER.DAT{2ad838bc-efea-11ee-a54d-000d3a94eaa1}.TM.blf
+-rw-r--r-- 1 NILABH 197121     4096 Dec  4 15:31 NTUSER.DAT{2ad838bc-efea-11ee-a54d-000d3a94eaa1}.TM.blf.cnpf
+-rw-r--r-- 1 NILABH 197121   561152 Jul 16 13:34 NTUSER.DAT{2ad838bc-efea-11ee-a54d-000d3a94eaa1}.TMContainer00000000000000000001.regtrans-ms
+-rw-r--r-- 1 NILABH 197121     4096 Dec  4 15:31 NTUSER.DAT{2ad838bc-efea-11ee-a54d-000d3a94eaa1}.TMContainer00000000000000000001.regtrans-ms.cnpf
+-rw-r--r-- 1 NILABH 197121   561152 Jul 16 13:34 NTUSER.DAT{2ad838bc-efea-11ee-a54d-000d3a94eaa1}.TMContainer00000000000000000002.regtrans-ms
+-rw-r--r-- 1 NILABH 197121     4096 Dec  4 15:31 NTUSER.DAT{2ad838bc-efea-11ee-a54d-000d3a94eaa1}.TMContainer00000000000000000002.regtrans-ms.cnpf
+lrwxrwxrwx 1 NILABH 197121       67 Oct 20  2024 NetHood -> /c/Users/NILABH/AppData/Roaming/Microsoft/Windows/Network Shortcuts
+drwxr-xr-x 1 NILABH 197121        0 Aug 12 15:44 OneDrive
+lrwxrwxrwx 1 NILABH 197121       67 Oct 20  2024 PrintHood -> /c/Users/NILABH/AppData/Roaming/Microsoft/Windows/Printer Shortcuts
+lrwxrwxrwx 1 NILABH 197121       56 Oct 20  2024 Recent -> /c/Users/NILABH/AppData/Roaming/Microsoft/Windows/Recent
+drwxr-xr-x 1 NILABH 197121        0 Jul 17  2025 Saved Games
+drwxr-xr-x 1 NILABH 197121        0 Dec  8  2024 Searches
+lrwxrwxrwx 1 NILABH 197121       56 Oct 20  2024 SendTo -> /c/Users/NILABH/AppData/Roaming/Microsoft/Windows/SendTo
+lrwxrwxrwx 1 NILABH 197121       60 Oct 20  2024 Start Menu -> /c/Users/NILABH/AppData/Roaming/Microsoft/Windows/Start Menu
+lrwxrwxrwx 1 NILABH 197121       59 Oct 20  2024 Templates -> /c/Users/NILABH/AppData/Roaming/Microsoft/Windows/Templates
+drwxr-xr-x 1 NILABH 197121        0 Dec  5 11:16 Videos
+drwxr-xr-x 1 NILABH 197121        0 Nov 10 23:55 aarambhathon-sikandar-k-chukandar-project
+drwxr-xr-x 1 NILABH 197121        0 Nov 19 18:20 aimixcheck
+drwxr-xr-x 1 NILABH 197121        0 Sep 13  2024 ansel
+drwxr-xr-x 1 NILABH 197121        0 Nov  1 21:02 claude-skills
+drwxr-xr-x 1 NILABH 197121        0 Dec  5 00:02 cse101_lab4
+drwxr-xr-x 1 NILABH 197121        0 Dec  4 23:49 cse103_lab
+drwxr-xr-x 1 NILABH 197121        0 Dec  4 23:43 developer-portfolio
+drwxr-xr-x 1 NILABH 197121        0 Nov 25 09:54 live-edit
+-rw-r--r-- 1 NILABH 197121  6455296 Oct 20  2024 ntuser.dat.LOG1
+-rw-r--r-- 1 NILABH 197121  6455296 Oct 20  2024 ntuser.dat.LOG2
+-rw-r--r-- 1 NILABH 197121       20 Oct 20  2024 ntuser.ini
+drwxr-xr-x 1 NILABH 197121        0 Nov 25 18:59 reelmimic
+drwxr-xr-x 1 NILABH 197121        0 Dec  5 00:08 weekly-study-time-tracker
+drwxr-xr-x 1 NILABH 197121        0 Dec  5 18:30 xerj-data
+
+=== ps aux head -10 ===
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+       57       1      57      22464  ?         197609 21:27:10 /usr/bin/bash
+       61      57      57      16552  ?         197609 21:27:10 /usr/bin/head
+       60      57      57       1916  ?         197609 21:27:10 /usr/bin/ps
+
+=== df -h ===
+Filesystem            Size  Used Avail Use% Mounted on
+C:/Program Files/Git  476G  247G  230G  52% /
+D:                     58G   32G   26G  56% /d
+E:                     15G  455M   15G   4% /e
+
+=== free -h (PowerShell CIM fallback: free not in Git Bash) ===
               total        used        free
-Mem:          15.68Gi     13.13Gi      2.55Gi
+Mem:          15.68Gi     12.29Gi      3.39Gi
+Swap:           0B          0B          0B
